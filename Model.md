@@ -1,1 +1,1 @@
-TO DO
+This directory store the mains models.
