@@ -1,1 +1,1 @@
-todo
+_TransportFactory.gaml_ contains all the factory needed to create implemented [Transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml).
