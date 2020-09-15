@@ -1,1 +1,1 @@
-This directory is used to store all the species.
+This directory is used to store all the behavioural species.
