@@ -1,1 +1,1 @@
-todo
+_Road.gaml_ is a species that represents the links of network graph.
