@@ -1,1 +1,1 @@
-This directory is used to store all the behavioural species.
+This directory stores all the species used during the simulation.
