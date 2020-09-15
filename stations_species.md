@@ -1,1 +1,1 @@
-TO DO
+This directory store the stations species that correspond to the right [public transports](https://github.com/ANR-Switch/Switch/wiki/PublicTransport.gaml).
