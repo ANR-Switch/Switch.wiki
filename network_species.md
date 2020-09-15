@@ -1,1 +1,1 @@
-TO DO
+This directory stores all the species needed to represent the trafic network, those species are mainly trafic infrastructures.
