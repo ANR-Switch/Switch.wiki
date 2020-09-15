@@ -1,1 +1,2 @@
-TO DO
+This is a basic experiment that inherit from [Abstract Experiment.gaml](https://github.com/ANR-Switch/Switch/wiki/Abstract-Experiment.gaml).
+This experiment does not add feature to the [Abstract Experiment.gaml](https://github.com/ANR-Switch/Switch/wiki/Abstract-Experiment.gaml).
