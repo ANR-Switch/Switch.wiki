@@ -1,1 +1,1 @@
-TODO
+_Station.gaml_ is the main station species. This species contains the commons behaviours of all stations (independant from the [public transport](https://github.com/ANR-Switch/Switch/wiki/PublicTransport.gaml) that gather the station).
