@@ -1,1 +1,1 @@
-This directory store the mains models.
+This directory stores the mains models.
