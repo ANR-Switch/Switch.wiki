@@ -1,1 +1,1 @@
-TO DO
+_SortedMap.gaml_ is a species that manages to always represents a sorted list of lists.
