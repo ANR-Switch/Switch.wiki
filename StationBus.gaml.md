@@ -1,1 +1,1 @@
-TODO
+_StationBus.gaml_ is a species that represents stations collected by [buses](https://github.com/ANR-Switch/Switch/wiki/Bus.gaml).
