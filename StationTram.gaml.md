@@ -1,1 +1,1 @@
-todo
+_StationTram.gaml_ is a species that represents stations collected by [Trams](https://github.com/ANR-Switch/Switch/wiki/Tram.gaml).
