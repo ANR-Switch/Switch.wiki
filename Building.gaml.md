@@ -1,1 +1,1 @@
-todo
+_Building.gaml_ is a species that represents a building. Buildings are used as target for [activities](https://github.com/ANR-Switch/Switch/wiki/Generate-Agenda.gaml).
