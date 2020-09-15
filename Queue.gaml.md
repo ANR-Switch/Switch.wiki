@@ -1,1 +1,1 @@
-TO DO
+_Queue.gaml_ is a species that represents FIFO queue.
