@@ -1,1 +1,1 @@
-TO DO
+This directory is used to store all the species.
