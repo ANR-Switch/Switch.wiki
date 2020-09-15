@@ -1,1 +1,1 @@
-TO DO
+This is the main experiment, it implements various basic features like the simulation display with its legend overlay. As it is an abstract experiment it can not be used, a concrete experiment must inherit this experiment.
