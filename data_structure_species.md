@@ -1,1 +1,1 @@
-TO DO
+This directory stores all the species that represent data structure. As GAMA is agent based, data structures are also agents.
