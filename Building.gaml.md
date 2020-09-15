@@ -1,1 +1,1 @@
-_Building.gaml_ is a species that represents a building. Buildings are used as targets for [activities](https://github.com/ANR-Switch/Switch/wiki/Generate-Agenda.gaml).
+_Building.gaml_ is a species that represents a building. Buildings are used as places where [individuals](https://github.com/ANR-Switch/Switch/wiki/Individual.gaml) can do [activities](https://github.com/ANR-Switch/Switch/wiki/Generate-Agenda.gaml).
