@@ -1,1 +1,1 @@
-todo
+_StationMetro.gaml_ is a species that represents stations collected by [metros](https://github.com/ANR-Switch/Switch/wiki/Metro.gaml).
