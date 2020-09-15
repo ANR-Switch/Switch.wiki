@@ -1,1 +1,1 @@
-TO DO
+This directory stores the species factories
