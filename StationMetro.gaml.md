@@ -1,1 +1,1 @@
-_StationMetro.gaml_ is a species that represents stations collected by [metros](https://github.com/ANR-Switch/Switch/wiki/Metro.gaml).
+_StationMetro.gaml_ is a species that represents stations collected by [metros](https://github.com/ANR-Switch/Switch/wiki/Metro.gaml).This species inherits from [Station](https://github.com/ANR-Switch/Switch/wiki/Station.gaml), it adds nothing, its purpose is to differentiate stations collected by metros from the others.
