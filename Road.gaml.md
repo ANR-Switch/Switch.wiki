@@ -25,6 +25,9 @@ _Road.gaml_ is a species that represents the links of network graph.
   * _occupation_ratio_ (float): value computed like: _occupation_ratio_ = _current_capacity_ / _max_capacity_ .
   * _present_pedestrians_ (list\<[Walk](https://github.com/ANR-Switch/Switch/wiki/Walk.gaml)>): stores all the pedestrians using this road, it could be as the sidewalk. 
   * _present_bikes_ (list\<[Walk](https://github.com/ANR-Switch/Switch/wiki/Bike.gaml)>): stores all the bikes using this road.
+  * _present_transports_ ([Queue](https://github.com/ANR-Switch/Switch/wiki/Queue.gaml)):
+  * _waiting_transports_ ([SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)):
+
 * Reflex
 
 * Action
