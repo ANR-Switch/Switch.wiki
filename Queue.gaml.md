@@ -1,7 +1,7 @@
 _Queue.gaml_ is a species that represents FIFO queue.
 
 * Attributes
-  * _queue_ (list<list>): this is where all the data is stored, this attributes is type list<list> so the queue can manage collection as input structure.
+  * _queue_ (list\<list>): this is where all the data is stored, this attributes is type list<list> so the queue can manage collection as input structure.
 
 * Reflex
 
