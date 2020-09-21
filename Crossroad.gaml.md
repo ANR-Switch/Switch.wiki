@@ -3,6 +3,7 @@ _Crossroad.gaml_ is a species that represents the start or the end of a [road](h
 * Attributes
   * _type_ (string): 
   * _crossing_ (string):
+  * _sub_areas_ (lis<string>):
 
 * Reflex
 
