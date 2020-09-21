@@ -7,7 +7,7 @@ _Queue.gaml_ is a species that represents FIFO queue.
 
 * Action
   * void **add** (list _list_to_add_): concat the input _list_to_add_ at the end of _queue_.
-  * list **element** (void): return the _queue_ first element.
+  * list **element** (void): return _queue_ first element.
   * bool **isEmpty** (void): return true if _queue_ is empty, return false if not.
 
 * Experiment
