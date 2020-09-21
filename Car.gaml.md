@@ -1,1 +1,1 @@
-todo
+_Car.gaml_ is a species that represents a car. This species inherits from [PrivateTransport](https://github.com/ANR-Switch/Switch/wiki/PrivateTransport.gaml).
