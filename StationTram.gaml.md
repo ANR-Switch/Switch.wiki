@@ -1,1 +1,1 @@
-_StationTram.gaml_ is a species that represents stations collected by [Trams](https://github.com/ANR-Switch/Switch/wiki/Tram.gaml).
+_StationTram.gaml_ is a species that represents stations collected by [Trams](https://github.com/ANR-Switch/Switch/wiki/Tram.gaml). This species inherits from [Station](https://github.com/ANR-Switch/Switch/wiki/Station.gaml), it adds nothing, its purpose is to differentiate stations collected by trams from the others.
