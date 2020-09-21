@@ -1,1 +1,1 @@
-_StationBus.gaml_ is a species that represents stations collected by [buses](https://github.com/ANR-Switch/Switch/wiki/Bus.gaml).
+_StationBus.gaml_ is a species that represents stations collected by [buses](https://github.com/ANR-Switch/Switch/wiki/Bus.gaml). This species inherits from [Station](https://github.com/ANR-Switch/Switch/wiki/Station.gaml), it adds nothing, its purpose is to differentiate stations collected by buses from the others.
