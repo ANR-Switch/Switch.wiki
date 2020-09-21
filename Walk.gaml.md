@@ -1,1 +1,1 @@
-todo
+_Walk.gaml_ is a species that represents someone using its legs as transport mode. This species inherits from [PrivateTransport](https://github.com/ANR-Switch/Switch/wiki/PrivateTransport.gaml).
