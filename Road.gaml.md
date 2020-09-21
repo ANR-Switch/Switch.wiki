@@ -23,16 +23,22 @@ _Road.gaml_ is a species that represents the links of network graph.
   * _current_capacity_ (float): the actual road storage capacity (in meter). This value is computed using _max_capacity_ decreased by each [transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) _size_ present on the road.
   * _is_jammed_ (bool): equals true if the road is jammed equals false if not. A road is jammed if _occupation_ratio_ is greater than _jam_threshold_ (a value presents in [Parameters.gaml](https://github.com/ANR-Switch/Switch/wiki/Parameters.gaml)).
   * _occupation_ratio_ (float): value computed like: _occupation_ratio_ = _current_capacity_ / _max_capacity_ .
-  * _present_pedestrians_ (list\<[Walk](https://github.com/ANR-Switch/Switch/wiki/Walk.gaml)>): stores all the pedestrians using this road, it could be as the sidewalk. 
-  * _present_bikes_ (list\<[Walk](https://github.com/ANR-Switch/Switch/wiki/Bike.gaml)>): stores all the bikes using this road.
-  * _present_transports_ ([Queue](https://github.com/ANR-Switch/Switch/wiki/Queue.gaml)):
-  * _waiting_transports_ ([SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)):
+  * _present_pedestrians_ (list\<[Walk](https://github.com/ANR-Switch/Switch/wiki/Walk.gaml)>): stores all the pedestrians using this road, it could be seen as the sidewalk. 
+  * _present_bikes_ (list\<[Bike](https://github.com/ANR-Switch/Switch/wiki/Bike.gaml)>): stores all the bikes using this road.
+  * _present_transports_ ([Queue](https://github.com/ANR-Switch/Switch/wiki/Queue.gaml)): stores transports in a queue with FIFO behaviour.
+  * _waiting_transports_ ([SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)): stores entering requests sorted by received times.
 
 * Reflex
 
 * Action
-  * void **add** (list _list_to_add_): concat the input _list_to_add_ at the end of _queue_.
-  * list **element** (void): return _queue_ first element.
-  * bool **isEmpty** (void): return true if _queue_ is empty, return false if not.
+  * void **enterRequest** ([Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) _t_, float _request_time_): action called by [transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) when they want to enter in the road. This action check if there is enough capacity to accept _t_. If the road don't have the capacity to store _t_ then _t_ is registered in _waiting_transports_ with its _request_time_.
+  * void **acceptTransport** (float _entry_time_): action called when a [transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) leave the road and then free space on the road. **acceptTransport** will notify the oldest transport stored in _waiting_transports_ that it can now enter the road. The action let enter transports until the road is full.
+  * void **queueInRoad** ([Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) _t_, float _entry_time_): action called by [transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) when they were notified by the road they can enter it. This action store _t_ in the right structure depending on its type, for exemple, if _t_ is a [Bike](https://github.com/ANR-Switch/Switch/wiki/Bike.gaml), it will be stored in _present_bikes_.
+  * void **leave** ([Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) _t_, float _signal_time_): action called by [transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) when they leave the road. This action free space and call **acceptTransport**.
+  * float **getHeadPresentTransportLeaveTime**(void): return the minimal time at which the transport at the head of the road (_present_transports_ head) could leave.
+  * [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) **getHeadPresentTransport** (void): return the transport at the head of the road (_present_transports_ head).
+  * float **getWaitingTimeRequest** (int _index_): return the _request_time_ (given in **enterRequest**) of the transport presents at _index_ in _waiting_transports_.
+  * [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) **getWaitingTransport**(int _index_): return the transport presents at _index_ in _waiting_transports_.
+  * bool **hasCapacity** (float _capacity_): return true if _current_capacity_ > _capacity_, return false if not.
 
 * Experiment
