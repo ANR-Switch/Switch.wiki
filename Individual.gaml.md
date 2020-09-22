@@ -14,7 +14,7 @@ _Individual.gaml_ is a species that represents a person. The main goal for the i
   * _leisure_place_ (point): the individual leisure place.
   * _times_to_join_activity_ (list\<list>): all the trip times made to join activities.
   * _times_spent_in_activity_ (list\<list>): all the times spent in activities.
-  * _transport_trip_ (list\<list>): the trip the individual has to follow to join the activity. The list is like [[string tp_mode, point start_pos, point target_pos]...[]].
+  * _transport_trip_ (list\<list>): the trip the individual has to follow to join the activity. The list is like [[string tp_mode, point start_pos, point target_pos]].
   * _trip_pointer_ (int): points towards the actual step of _transport_trip_.
 
 * Reflex
