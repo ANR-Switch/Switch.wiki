@@ -1,4 +1,4 @@
-_PrivateTransport.gaml_ is a species that represents transports that can be own by particular. It inherits from [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml). This species contains the commons attibutes and behaviours of all private transports.
+_PrivateTransport.gaml_ is a species that represents transports that can be own by particular. It inherits from [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml). This species contains the commons attibutes and behaviours of all private transports. The private transports are mainly created by [individuals](https://github.com/ANR-Switch/Switch/wiki/Individual.gaml).
 
 * Attributes
   * _passengers_ (list\<[Passenger](https://github.com/ANR-Switch/Switch/wiki/Passenger.gaml)>): stores all the [passengers](https://github.com/ANR-Switch/Switch/wiki/Passenger.gaml) presents in this transport. The first [passenger](https://github.com/ANR-Switch/Switch/wiki/Passenger.gaml) of this list is considered as the driver and the owner of the vehicule.
