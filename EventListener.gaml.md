@@ -1,1 +1,11 @@
-todo
+_EventListener.gaml_ is a particular species. The main purpose of this species is to force sub species to implement the **setSignal** action.
+
+
+* Attributes.
+
+* Reflex
+
+* Action
+  * void **setSignal** (float signal_time, string signal_type): a virtual action that has to be implemented by sub species. This action allows sub species to receive signals from the [EventManager](https://github.com/ANR-Switch/Switch/wiki/EventManager.gaml).
+
+* Experiment
