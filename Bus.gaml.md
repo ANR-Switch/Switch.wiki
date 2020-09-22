@@ -1,1 +1,1 @@
-todo
+_Bus.gaml_ is a species that represents a bus. This species inherits from [PublicTransport](https://github.com/ANR-Switch/Switch/wiki/PublicTransport.gaml).
