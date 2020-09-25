@@ -26,6 +26,7 @@ _Road.gaml_ is a species that represents the links of network graph.
   * _present_pedestrians_ (list\<[Walk](https://github.com/ANR-Switch/Switch/wiki/Walk.gaml)>): stores all the pedestrians using this road, it could be seen as the sidewalk. 
   * _present_bikes_ (list\<[Bike](https://github.com/ANR-Switch/Switch/wiki/Bike.gaml)>): stores all the bikes using this road.
   * _present_transports_ ([Queue](https://github.com/ANR-Switch/Switch/wiki/Queue.gaml)): stores transports in a queue with FIFO behaviour.
+  * _present_buses_ ([Queue](https://github.com/ANR-Switch/Switch/wiki/Queue.gaml)): stores buses in a queue with FIFO behaviour.
   * _waiting_transports_ ([SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)): stores entering requests sorted by received times.
 
 * Reflex
@@ -35,8 +36,10 @@ _Road.gaml_ is a species that represents the links of network graph.
   * void **acceptTransport** (float _entry_time_): action called when a [transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) leave the road and then free space on the road. **acceptTransport** will notify the oldest transport stored in _waiting_transports_ that it can now enter the road. The action let enter transports until the road is full.
   * void **queueInRoad** ([Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) _t_, float _entry_time_): action called by [transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) when they were notified by the road they can enter it. This action store _t_ in the right structure depending on its type, for exemple, if _t_ is a [Bike](https://github.com/ANR-Switch/Switch/wiki/Bike.gaml), it will be stored in _present_bikes_.
   * void **leave** ([Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) _t_, float _signal_time_): action called by [transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) when they leave the road. This action free space and call **acceptTransport**.
-  * float **getHeadPresentTransportLeaveTime**(void): return the minimal time at which the transport at the head of the road (_present_transports_ head) could leave.
+  * float **getHeadPresentTransportLeaveTime**(void): return the minimal time the transport at the head of the road (_present_transports_ head) can leave the road.
   * [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) **getHeadPresentTransport** (void): return the transport at the head of the road (_present_transports_ head).
+  * float **getHeadPresentBusLeaveTime**(void): return the minimal time at the bus at the head of the road (_present_transports_ head) can leave the road.
+  * [Bus](https://github.com/ANR-Switch/Switch/wiki/Bus.gaml) **getHeadPresentBus** (void): return the bus at the head of the bus lane (_present_buses_ head).
   * float **getWaitingTimeRequest** (int _index_): return the _request_time_ (given in **enterRequest**) of the transport presents at _index_ in _waiting_transports_.
   * [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) **getWaitingTransport**(int _index_): return the transport presents at _index_ in _waiting_transports_.
   * bool **hasCapacity** (float _capacity_): return true if _current_capacity_ > _capacity_, return false if not.
