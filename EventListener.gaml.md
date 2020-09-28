@@ -6,6 +6,6 @@ The species that inherit EventListener are: [Transport](https://github.com/ANR-S
 * Reflex
 
 * Action
-  * void **setSignal** (float signal_time, string signal_type): a virtual action that has to be implemented by sub species. This action allows sub species to receive signals from the [EventManager](https://github.com/ANR-Switch/Switch/wiki/EventManager.gaml).
+  * void **setSignal** (float signal_time, string signal_type): a virtual action that has to be implemented by sub species. This action allows sub species to receive signals mainly from the [EventManager](https://github.com/ANR-Switch/Switch/wiki/EventManager.gaml) but from other species too.
 
 * Experiment
