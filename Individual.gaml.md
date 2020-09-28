@@ -1,4 +1,4 @@
-_Individual.gaml_ is a species that represents a person. The main goal for the individuals is to complete their agenda. An [agenda](https://github.com/ANR-Switch/Switch/wiki/stochastic-population-generation.gaml) is an ordered list of activities. An activity is defined by a place and an hour.
+_Individual.gaml_ is a species that represents a person. The main goal for the individuals is to complete their agenda. An [agenda](https://github.com/ANR-Switch/Switch/wiki/stochastic-population-generation.gaml) is an ordered list of activities. An activity is defined by a place and an hour. Inherits from [Passenger](https://github.com/ANR-Switch/Switch/wiki/Passenger.gaml).
 
 
 * Attributes.
