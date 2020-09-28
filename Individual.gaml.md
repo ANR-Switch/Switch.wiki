@@ -31,6 +31,6 @@ _Individual.gaml_ is a species that represents a person. The main goal for the i
   * void **useCar** (void): create a bike and give it trip parameters. This action modify super species [Passenger](https://github.com/ANR-Switch/Switch/wiki/Passenger.gaml) attribute _current_bike_. The individual will be notified by "arrived" when the trip is over.
   * void **useCar** (void): create legs and give it trip parameters. This action modify super species [Passenger](https://github.com/ANR-Switch/Switch/wiki/Passenger.gaml) attribute _current_walk_. The individual will be notified by "arrived" when the trip is over.
   * bool **hasCar** (void): return true if the individual has a car, return false if not.
-  * bool **hasCar** (void): return true if the individual has a bike, return false if not.
+  * bool **hasBike** (void): return true if the individual has a bike, return false if not.
 
 * Experiment
