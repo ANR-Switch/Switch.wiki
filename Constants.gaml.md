@@ -1,1 +1,1 @@
-todo
+_Constants.gaml_ stores all the simulation constant attributes.
