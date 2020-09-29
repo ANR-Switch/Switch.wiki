@@ -1,4 +1,4 @@
-_Transport.gaml_ is the main transport species. This species contains the commons attibutes and behaviours of all transports.
+_Transport.gaml_ is the main transport species. This species contains the commons attibutes and behaviours of all transports. Inherits from [EventListener](https://github.com/ANR-Switch/Switch/wiki/EventListener.gaml).
 
 * Attributes
   * _transport_mode_ (string): a string name of corresponding transport mode.
