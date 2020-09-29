@@ -1,1 +1,1 @@
-todo
+_Parameters.gaml_ contains all the simulation parameters.
