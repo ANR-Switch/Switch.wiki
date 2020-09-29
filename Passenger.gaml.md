@@ -1,4 +1,4 @@
-_Passenger.gaml_ is a species that represents a person on board in a transport. The main goal for this species is to collect data about trips and transports. The main part of passengers behaviour is implemented in sub species [Individual](https://github.com/ANR-Switch/Switch/wiki/Individual.gaml).
+_Passenger.gaml_ is a species that represents a person on board in a transport. The main goal for this species is to collect data about trips and transports. The main part of passengers behaviour is implemented in sub species [Individual](https://github.com/ANR-Switch/Switch/wiki/Individual.gaml). Inherits from [EventListener](https://github.com/ANR-Switch/Switch/wiki/EventListener.gaml).
 
 
 * Attributes.
