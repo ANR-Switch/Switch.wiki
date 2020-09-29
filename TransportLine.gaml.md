@@ -1,1 +1,22 @@
-todo
+_TransportLine.gaml_ is a species that represents public transports lines. This species refers directly to the entity routes from [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en). Inherits from [EventListener](https://github.com/ANR-Switch/Switch/wiki/EventListener.gaml).
+
+* Attributes
+  * _id_ (string): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) routes route_id. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml).
+  * _short_name_ (string): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) routes route_short_name. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml).
+  * _long_name_ (string): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) routes route_long_name. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml).
+  * _transport_type_ (int): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) routes route_type. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml).
+  * _line_shapes_ (map\<string,geometry>): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) shapes. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml). This attribute may not be affected as the shapes.txt is optionnal in the [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) format. This map key is related to to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) shapes shape_id.
+  * _trip_shapes_ (map\<string,string>): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) trips shape_id. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml). This map link a trips trip_id (map key) to the corresponding shapes shape_id.
+  * _line_color_ (map\<string,string>): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) routes route_color. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml).
+  * _trips_ (map\<string,list\<list>>): refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) stop_times informations. It is initialized during [GTFS data import process](https://github.com/ANR-Switch/Switch/wiki/import-GTFS.gaml). The map keys are trip_id and the list is all the information about the corresponding trip, list\<list> is like \[\[string arrival_time, string departure_time, Station station_to_collect]].
+  * _served_station_ (list\<[Station](https://github.com/ANR-Switch/Switch/wiki/Station.gaml)>): stores all the station managed by this transport line. This attribute is used by [Individual](https://github.com/ANR-Switch/Switch/wiki/Individual.gaml) to compute a trip.
+  * _starting_times_ (map\<string, list\<list>): stores all the times when there is a starting trip. The map keys refers to [GTFS](https://developers.google.com/transit/gtfs/reference?hl=en) calendar service_id so the map links date with their departure times. The list\<list> is like \[\[string starting_time, string trip_id, [Station](https://github.com/ANR-Switch/Switch/wiki/Station.gaml) first_station]].
+
+* Reflex
+
+* Action
+  * action **RegisterTodayDepartures** (void): register all the trip departure event with the [EventManager](https://github.com/ANR-Switch/Switch/wiki/EventManager.gaml) using _starting_times_ attribute.
+  * void **setSignal** (float _signal_time_, string _signal_type_): action called by the [EventManager](https://github.com/ANR-Switch/Switch/wiki/EventManager.gaml). The _signal_type_ received is always the trip_id to start at _signal_time_.
+  * date **hour2date** (string time_): convert a time from GTFS format string (HH:mm:ss) to a GAMA date type. /!\ the returned date has the year, month and day from the _current_date_. If the computed date is before _current_date_ then the hour corresponds to the next day so we add a day to the returned date.
+
+* Experiment
