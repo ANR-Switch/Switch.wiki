@@ -3,13 +3,9 @@ _logger.gaml_ is a species that stores all the informations for export purposes.
 * Attributes.
 
   * _time_step_ (float): this is the time slot value, all the data collected by the logger during a day are divided in time slots.
-
   * _late_times_by_transports_modes_during_day_ (map\<string, map\<string,[SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)>>): stores all the informations about late delays. The first key is a string corresponding to the day time when the data is collected, this key is computed by **getKey**. The second key is the concerned [transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) name.
-
   * _speed_by_transports_modes_during_day_ (map\<string, map\<string,[SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)>>): stores all the informations about [transports](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) speeds. The first key is a string corresponding to the day time when the data is collected, this key is computed by **getKey**. The second key is the [transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) name.
-
   * _road_occupations_ratios_during_day_ (map\<string,[SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)>): stores all the informations about [roads](https://github.com/ANR-Switch/Switch/wiki/Road.gaml) occupation. The key is a string corresponding to the day time when the data is collected, this key is computed by **getKey**.
-
   * _bus_waiting_during_day_ (map\<string,[SortedMap](https://github.com/ANR-Switch/Switch/wiki/SortedMap.gaml)>): stores all the informations about [individuals](https://github.com/ANR-Switch/Switch/wiki/Individual.gaml) waiting at [stations](https://github.com/ANR-Switch/Switch/wiki/Station.gaml) for a [bus](https://github.com/ANR-Switch/Switch/wiki/Bus.gaml). The key is a string corresponding to the day time when the data is collected, this key is computed by **getKey**.
 
 * Reflex
