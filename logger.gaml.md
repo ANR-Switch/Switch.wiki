@@ -18,9 +18,11 @@ _logger.gaml_ is a species that stores all the informations for export purposes.
   * void **saveDataCSV** (void): reflex triggered at the end of a day, this reflex save in multiple CSV files, agregated data about its attributes. The files are saved in a new directory _dataset_+"/output_data/.
 
 * Action
-  * void **registerEvent** (float _signal_time_, EventListener _signal_target_, string _signal_type_): action that stores event in a _events_map_.
-  * [EventListener](https://github.com/ANR-Switch/Switch/wiki/EventListener.gaml) **getEventTarget** (int _event_index_): return the signal target presents at _event_index_ in _events_map_.
-  * float **getEventTime** (int _event_index_): return the signal time presents at _event_index_ in _events_map_.
-  * string **getEventType** (int _event_index_): return the signal message presents at _event_index_ in _events_map_.
+  * void **addDelayTime** (string _transport_type_, float _add_time_, float _delay_): action called by [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) in **endTrip**, adds _delay_ in _late_times_by_transports_modes_during_day_.
+  * void **addSpeed** (string _transport_type_, float _add_time_, float _speed_): action called by [Transport](https://github.com/ANR-Switch/Switch/wiki/Transport.gaml) in **endTrip**, adds _speed_ in _late_times_by_transports_modes_during_day_.
+  * void **addOccupationRatio** (float _add_time_, float _occup_ratio_): action called by **getRoadStats** reflex, adds _occup_ratio_ in _road_occupations_ratios_during_day_.
+  * void **addStationWaiting** (float _add_time_, float _waiting_time_): action called by [Individual](https://github.com/ANR-Switch/Switch/wiki/Individual.gaml), adds _waiting_time_ in_bus_waiting_during_day_.
+  * string **getStatsBuff** (list\<float> _data_list_): return a string containing all the main statistics computed on _data_list_.
+  * string **getKey** (float _add_time_): return a key for attributes maps. This key points towards the correct time slot according _add_time_.
 
 * Experiment
